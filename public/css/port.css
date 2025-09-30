@@ -153,12 +153,11 @@ article {
 	max-width: 700px;
 }
 
-.skill-item{
-	  background-color: rgba(255, 255, 255, 0.5);
-  padding: 15px;
-  border-radius: 10px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-
+.skill-item {
+	background-color: rgba(255, 255, 255, 0.5);
+	padding: 15px;
+	border-radius: 10px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .contact {
@@ -176,7 +175,6 @@ article {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-
 }
 
 .btn {
@@ -214,7 +212,6 @@ h2 {
 	font-size: 60px;
 	color: #6f42c1;
 	font-style: italic;
-
 }
 
 footer {
