@@ -5,6 +5,9 @@
 	<meta charset="UTF-8">
 	<title>田中一星のぽおとふぉりお</title>
 	<link rel="stylesheet" href="../css/port.css">
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/png" href="../images/neko.jpg">
+
 </head>
 
 <body>
@@ -12,8 +15,8 @@
 		<div class="fixed-bar">
 			<ul>
 				<li><img src="../images/KS.jpg" alt="会社のロゴ"></li>
-				<li class="color"><a href="#article_prof">PORTFOLIO</a></li>
-				<li class="color"><a href="#">CONTACT</a></li>
+				<li class="color"><a href="#article_prof">TOP</a></li>
+				<li class="color"><a href="#contact_form">CONTACT</a></li>
 			</ul>
 		</div>
 
@@ -34,11 +37,46 @@
 		</div>
 		<div class="skill">
 			<h1>スキル</h1>
+			<div class="skill-languege">
+				<div class="skill-item">
+					<h3>Java</h3>
+					<p>
+						・Javaの基礎構文<br>(変数宣言、入出力、演算子、配列、条件分岐、繰り返し)<br>
+						・Javaの独自構文<br>(クラス,メソッド,継承,カプセル化,インターフェイス)<br>
+						・Javaの応用構文<br>(コレクションフレームワーク、例外処理)<br>
+
+					</p>
+				</div>
+
+				<div class="skill-item">
+					<h3>Oracle</h3>
+					<p>
+						・SQLの基礎構文<br>(select、insert、update、delete)<br>
+						・SQLの応用構文<br>(集約、結合、並べ替え、サブクエリ、シーケンス、JDBC)<br>
+						・JDBCを使用しチーム開発演習に取り組む(CURD処理,SQLインジェクション)
+					</p>
+				</div>
+
+				<div class="skill-item">
+					<h3>HTML/CSS</h3>
+					<p>
+						・HTML<br>(HTML概要、タグの種類、テーブル、フォーム)<br>
+						・CSS<br>(プロパティの種類、ブロック構造、ページレイアウト)<br>
+					</p>
+				</div>
+
+				<div class="skill-item">
+					<h3>Spring</h3>
+					<p>
+						・COMMING SOON
+					</p>
+				</div>
+			</div>
 
 		</div>
 
 		<div class="contact">
-			<form>
+			<form id="contact_form">
 				<h2>CONTACT</h2>
 				<table>
 					<tr>
@@ -46,7 +84,7 @@
 						<td><input type="text" name="name" size="30" maxlength="20" placeholder="お名前"></td>
 					</tr>
 					<tr>
-						<th>MAIL-ADDRESS</th>
+						<th>MAIL ADDRESS</th>
 						<td>
 							<input type="email" name="mail" placeholder="メールアドレス">
 						</td>
@@ -61,11 +99,15 @@
 				</p>
 			</form>
 		</div>
+		<div class="owari">
+			<p>THANK YOU FOR COMMING</p>
+		</div>
+
 	</article>
 
 	<footer>
 
-		<p><small>©tanaka.conpany</small></p>
+		<p><small>©2025.tanaka.portolio</small></p>
 	</footer>
 
 

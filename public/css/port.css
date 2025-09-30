@@ -92,7 +92,7 @@ article {
 .prof_text p {
 	margin: 0;
 	line-height: 1.6;
-	font-size: 1.1em;
+	font-size: 1em;
 	/*親要素に対して2倍の大きさで*/
 }
 
@@ -123,9 +123,47 @@ article {
 	padding: 0;
 }
 
+.skill {
+	height: 100vh;
+	background-color: rgb(128, 128, 255);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	/* 上部に寄せる */
+	padding-top: 40px;
+	/* 上部余白 */
+}
+
+.skill h1 {
+	text-align: center;
+	color: black;
+	font-size: 2em;
+	margin-bottom: 30px;
+}
+
+
+
+.skill-languege {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2rem;
+	font-size: 0.8rem;
+	width: 100%;
+	max-width: 700px;
+}
+
+.skill-item{
+	  background-color: rgba(255, 255, 255, 0.5);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
 .contact {
 	height: auto;
-	background-color: rgb(239, 255, 100);
+	background-color: rgba(239, 255, 100);
 	/* 次の背景色 */
 	display: flex;
 	align-items: center;
@@ -141,12 +179,13 @@ article {
 
 }
 
-.btn {		/*ボタンを真ん中に*/
-  display: flex;
-  justify-content: center;
-  margin-top: 20px; 
+.btn {
+	/*ボタンを真ん中に*/
+	display: flex;
+	justify-content: center;
+	margin-top: 20px;
 
-  }
+}
 
 
 h2 {
@@ -155,6 +194,28 @@ h2 {
 }
 
 
+.owari {
+	background-color: rgb(251, 204, 236);
+	text-align: center;
+	height: 205px;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.owari p {
+	text-align: center;
+	font-size: 60px;
+	margin: 0;
+	padding: 0;
+	font-family: 'Playfair Display', serif;
+	font-size: 60px;
+	color: #6f42c1;
+	font-style: italic;
+
+}
 
 footer {
 	background-color: rgb(191, 191, 191);
@@ -164,14 +225,13 @@ footer {
 	padding: 0;
 }
 
-small{
+small {
 	text-align: center;
 	margin: 0;
 	padding: 0;
 }
 
-footer p{
+footer p {
 	margin: 0;
-	padding: 0;	
+	padding: 0;
 }
-
